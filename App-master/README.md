@@ -1,53 +1,131 @@
-# ReactJS-Spring-Boot-CRUD-Full-Stack-App - Course on YouTube
+# EmployeeHub – Employee Management System
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 1 - Project Overview
-=> https://youtu.be/n43h1eJ2EUE
+A full-stack Employee Management System developed using React.js, Spring Boot and MySQL. EmployeeHub helps organizations manage employee information through a simple and user-friendly dashboard.
 
-#### ReactJS + Spring Boot CRUD Full Stack App - 2 - Project Architecture and Development Process
-=> https://youtu.be/iK__liBIXWk
-#### ReactJS + Spring Boot CRUD Full Stack App - 3 - Create Spring Boot Project and Configure MySQL
-=> https://youtu.be/k5KnAhkRzh4
-#### ReactJS + Spring Boot CRUD Full Stack App - 4 - Creating JPA Entity + Repository
-=> https://youtu.be/FZwLlaMmers
-#### ReactJS + Spring Boot CRUD Full Stack App - 5 - Creating List Employee REST API
-=> https://youtu.be/L57OlxU0fEE
-#### ReactJS + Spring Boot CRUD Full Stack App - 6 - Creating React App
-=> https://youtu.be/tUXiPfNKUWE
-#### ReactJS + Spring Boot CRUD Full Stack App - 7 - Add Bootstrap 4 in React App
-=> https://youtu.be/ArxBR9C1oNA
-#### ReactJS + Spring Boot CRUD Full Stack App - 8 - Creating React List Employee Component
-=> https://youtu.be/Tpt9t5IV7Vw
-#### ReactJS + Spring Boot CRUD Full Stack App - 9 - Connecting React with List Employee REST API
-=> https://youtu.be/zXE7dCidXhc
-#### ReactJS + Spring Boot CRUD Full Stack App - 10 - Add Header and Footer to React App
-=> https://youtu.be/LOcy9uFzBBU
-#### ReactJS + Spring Boot CRUD Full Stack App - 11 - Configure Routing
-=> https://youtu.be/z2QAbWy1A40
-#### ReactJS + Spring Boot CRUD Full Stack App - 12 - Creating Add Employee REST API
-=> https://youtu.be/1y3pOPNrGms
-#### ReactJS + Spring Boot CRUD Full Stack App - 13 - Creating React Add Employee Component
-=> https://youtu.be/E_7uVf0RCl4
-#### ReactJS + Spring Boot CRUD Full Stack App - 14 - React Add Employee Form Handling
-=> https://youtu.be/S5AFJIfRxQU
-#### ReactJS + Spring Boot CRUD Full Stack App - 15 - Connecting React with Add Employee REST API
-=> https://youtu.be/ieMhlyjPjWo
-#### ReactJS + Spring Boot CRUD Full Stack App - 16 - Creating Get Employee By Id REST API
-=> https://youtu.be/L5SYbfkOTQA
-#### ReactJS + Spring Boot CRUD Full Stack App - 17 - Creating Update Employee REST API
-=> https://youtu.be/voJAjtioNN8
-#### ReactJS + Spring Boot CRUD Full Stack App - 18 - Creating React Update Employee
-=> https://youtu.be/GrIG4-lnLkQ
-#### ReactJS + Spring Boot CRUD Full Stack App - 19 - Connecting React with Update Employee REST API
-=> https://youtu.be/uPCWBOrU6Vs
-#### ReactJS + Spring Boot CRUD Full Stack App - 20 - Add & Update Employee with Single React Component 
-=> https://youtu.be/ksvDBGF7JRE
-#### ReactJS + Spring Boot CRUD Full Stack App - 21 - Creating Delete Employee REST API 
-=> https://youtu.be/dzgixz4X1KA
-#### ReactJS + Spring Boot CRUD Full Stack App - 22 - Connecting React with Delete Employee REST API
-=> https://youtu.be/L6wM7x0fqZs
-#### ReactJS + Spring Boot CRUD Full Stack App - 23 - Creating React View Employee Component
-=> https://youtu.be/XRWnM51Cd7o
-#### ReactJS + Spring Boot CRUD Full Stack App - 24 - Design and Show Data on View Employee Page
-=> https://youtu.be/XRWnM51Cd7o
-#### ReactJS + Spring Boot CRUD Full Stack App - 25 - It's Demo Time and Source Code on GitHub
-=> https://youtu.be/FX5HE_gnOTI
+## Features
+
+- Employee dashboard with summary statistics
+- Add new employees
+- View employee details
+- Update employee information
+- Delete employee records
+- Search employees
+- Filter employees by department
+- Pagination
+- Form validation
+- Duplicate email and phone number checks
+
+## Technology Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- HTML
+- CSS
+- Axios
+- React Router
+
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- REST APIs
+- Maven
+
+**Database**
+- MySQL
+
+**Development Tools**
+- Visual Studio Code
+- MySQL Workbench
+- Git and GitHub
+
+## Project Structure
+
+```text
+EmployeeHub/
+├── react-frontend/
+│   └── src/
+│       ├── components/
+│       ├── service/
+│       ├── App.js
+│       └── App.css
+│
+├── springboot-backend/
+│   └── src/main/
+│       ├── java/
+│       └── resources/
+│
+├── .gitignore
+└── README.md
+```
+
+## Database Configuration
+
+1. Install and start MySQL.
+2. Create a database:
+
+```sql
+CREATE DATABASE employeemanagement;
+```
+
+3. Configure your database credentials in `application.properties` using environment variables.
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/employeemanagement?useSSL=false
+spring.datasource.username=${DB_USERNAME:root}
+spring.datasource.password=${DB_PASSWORD}
+spring.jpa.hibernate.ddl-auto=update
+```
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Shwethanjali-A/EmployeeHub-Employee-Management-System.git
+```
+
+### 2. Start the backend
+
+Navigate to `springboot-backend` and configure your database environment variables.
+
+Run:
+
+```bash
+./mvnw spring-boot:run
+```
+
+On Windows PowerShell:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Backend runs at:
+
+`http://localhost:8080`
+
+### 3. Start the frontend
+
+Navigate to `react-frontend` and run:
+
+```bash
+npm install
+npm start
+```
+
+Frontend runs at:
+
+`http://localhost:3000`
+
+## Future Enhancements
+
+- User authentication and authorization
+- Role-based access control
+- Employee reports and analytics
+- Automated testing
+
+## Author
+
+Developed as a full-stack development project using React.js, Spring Boot and MySQL.
