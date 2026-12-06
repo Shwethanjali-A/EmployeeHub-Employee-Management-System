@@ -1,0 +1,27 @@
+
+# React dependencies
+node_modules/
+react-frontend/node_modules/
+
+# React build files
+react-frontend/build/
+
+# Java / Maven generated files
+target/
+springboot-backend/target/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
